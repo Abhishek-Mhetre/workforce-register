@@ -1,0 +1,14 @@
+:root{--ink:#17263a;--paper:#eef1f4;--card:#fff;--line:#c9d1da;--accent:#f2b705;--bad:#b3261e}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{display:flex;gap:16px;align-items:center;padding:12px 24px;background:var(--ink);color:#fff;border-bottom:6px solid var(--accent)}header span{margin-left:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:12px 24px 0}main{padding:12px 24px;max-width:1200px;margin:auto}
+button{font:inherit;padding:7px 14px;margin:2px;border:1px solid var(--ink);border-radius:4px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-current=true],button[aria-pressed=true]{background:var(--ink);color:#fff}
+form button:not([type=button]){background:var(--accent);font-weight:600}.danger{color:var(--bad);border-color:var(--bad)}
+input,select{display:block;width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;align-items:end;background:var(--card);padding:16px;margin-bottom:16px}
+.scroll{overflow-x:auto;background:var(--card)}table{width:100%;border-collapse:collapse}th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+.login{display:grid;place-items:center;min-height:100vh;background:var(--ink)}.login form{background:var(--card);padding:32px;width:min(360px,100%);border-top:10px solid var(--accent);display:grid;gap:12px}.login h1{margin:0}
+.error{color:var(--bad)}.note{border-left:4px solid var(--accent);background:var(--card);padding:8px 12px}
+dl,.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}dl div,.charts section{background:var(--card);padding:16px}dd{margin:0;font-size:2rem;font-weight:700}.charts{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.bar{display:grid;grid-template-columns:90px 1fr 90px;gap:8px;align-items:center;margin:8px 0}.bar i{background:var(--paper);height:18px}.bar b{display:block;height:100%;background:var(--accent)}.bar em{font-style:normal;text-align:right}
