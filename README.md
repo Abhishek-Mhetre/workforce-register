@@ -32,7 +32,7 @@ Open http://localhost:5173. Admin: `ADMIN` / `Admin@123`. Labours sign in with t
 `ADMIN_PASSWORD` only applies when the admin account is first created.
 
 ## Screenshot (demo data)
-![Analysis](screenshots/analysis.png)
+![Analysis](screenshots/image.png)
 
 ## Testing
 `cd server && npm test` (MongoDB must be running; it uses and clears the `workforce_test` database).
