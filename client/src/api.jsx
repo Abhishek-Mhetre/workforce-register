@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from 'react';
 
 export async function api(path, method = 'GET', body) {
   const token = JSON.parse(sessionStorage.getItem('user') || '{}').token;
-  const res = await fetch('/api' + path, { method, body: body && JSON.stringify(body),
+  const API_URL = import.meta.env.VITE_API_URL || '';
+const res = await fetch(API_URL + '/api' + path, { method, body: body && JSON.stringify(body),
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` } }).catch(() => null);
   const data = await res?.json().catch(() => null);
   if (!res || !data) throw new Error('Cannot reach the server. Check that it is running.');
