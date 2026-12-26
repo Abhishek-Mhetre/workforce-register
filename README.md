@@ -50,5 +50,5 @@ Covers Aadhaar validation, duplicate registration, role restrictions, attendance
 | Activity | What I asked Code0 | How it helped | What I verified myself | Outcome |
 |---|---|---|---|---|
 | 1. Project Development |Help me build a Workforce Register application with a React frontend and Node.js backend, including employee management features. |Helped structure the application, develop frontend components, and connect the frontend with backend APIs. |Checked employee-related forms, API requests, data submission, and application functionality. |Developed a working full-stack Workforce Register application. |
-| 2. Database Integration & Debugging| | | | |
-| 3.Deployment & Testing | | | | |
+| 2. Database Integration & Debugging |Help me connect the Node.js backend with MongoDB Atlas and troubleshoot database connection errors. |Helped identify MongoDB connection issues, environment variable configuration, and database authentication problems. |Checked .env configuration, MongoDB connection settings, and backend server logs. |Improved database connectivity and backend configuration. |
+| 3.Deployment & Testing |Help me deploy the application using GitHub and Render and troubleshoot deployment and routing errors. |Helped identify deployment configuration issues, Node.js version settings, and API routing problems. |Tested deployment logs, backend API endpoints, and frontend-backend communication. |Published the project source code on GitHub and worked on resolving deployment issues. |
