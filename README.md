@@ -49,6 +49,6 @@ Covers Aadhaar validation, duplicate registration, role restrictions, attendance
 <!-- Fill in only with work you actually did in Code0. -->
 | Activity | What I asked Code0 | How it helped | What I verified myself | Outcome |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1. Project Development | | | | |
 | 2 | | | | |
 | 3 | | | | |
