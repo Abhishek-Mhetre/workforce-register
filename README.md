@@ -49,6 +49,6 @@ Covers Aadhaar validation, duplicate registration, role restrictions, attendance
 <!-- Fill in only with work you actually did in Code0. -->
 | Activity | What I asked Code0 | How it helped | What I verified myself | Outcome |
 |---|---|---|---|---|
-| 1. Project Development | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1. Project Development |Help me build a Workforce Register application with a React frontend and Node.js backend, including employee management features. |Helped structure the application, develop frontend components, and connect the frontend with backend APIs. |Checked employee-related forms, API requests, data submission, and application functionality. |Developed a working full-stack Workforce Register application. |
+| 2. Database Integration & Debugging| | | | |
+| 3.Deployment & Testing | | | | |
